@@ -1,67 +1,62 @@
-<div align="center">
+<p>
+  <a href="https://www.polalco.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+      <img src="assets/header-light.svg" width="100%" alt="Pol Alcoverro. Software engineer by day, DJ by night. Barcelona.">
+    </picture>
+  </a>
+</p>
 
-<img src="assets/banner.svg" width="100%" alt="Pol Alcoverro — Full-stack engineer, Barcelona" />
+I'm a software engineer at [The Etailers](https://www.theetailers.com) in Barcelona. I build the data pipelines behind EcommGuard, our ecommerce analytics dashboards, and I automate the recurring data and operations work that nobody should be doing by hand.
 
-<br/>
+On my own time I ship small products that people actually use, and I play as a DJ under the name **ALCO**.
 
-![STATUS](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-ff0033?style=for-the-badge&labelColor=000000)
-![THESIS](https://img.shields.io/badge/FIB--UPC%20THESIS-9.3%2F10-ffffff?style=for-the-badge&labelColor=000000)
-![REMOTE](https://img.shields.io/badge/REMOTE-READY-ff0033?style=for-the-badge&labelColor=000000)
+<p>
+  <a href="https://www.polalco.com/dev">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pol-alcoverro-sabat%C3%A9-6519192a1/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:polalcoverros@gmail.com">polalcoverros@gmail.com</a>
+</p>
 
-<br/><br/>
+<br>
 
-<img src="assets/terminal.svg" width="92%" alt="Terminal: whoami, shipped projects, status open to work" />
+## Selected work
 
-</div>
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| **[GradeTracker](https://www.gradetracker.es/)** | University grade calculator and progress tracker, with what-if calculations and an AI chatbot for academic planning. | Next.js · TypeScript |
+| **[FIB Hub](https://fib-hub.vercel.app/)** | Searchable hub of notes, past exams, solutions and professor reviews for FIB students. [Source](https://github.com/polalco13/fib-hub) | React · Node.js · PostgreSQL |
+| **[BusosPenedès](https://busos-alco.vercel.app/)** | Bus timetables between the Alt Penedès and Barcelona, made to be checked on a phone while you wait at the stop. [Source](https://github.com/polalco13/transport-penedes) | Next.js · TypeScript |
+| **[polalco.com](https://www.polalco.com)** | My own site: one page, two channels. Engineer by day, DJ by night. [Source](https://github.com/polalco13/newportfolio) | Astro · TypeScript · WebGL |
 
-<br/>
+## Experience
 
-## ▌ SHIPPED. LIVE. USED.
+| When | Role | Where |
+| :-- | :-- | :-- |
+| **2026&nbsp;–&nbsp;now** | Software Engineer | The Etailers · Barcelona |
+| **2026** | Full Stack Developer | Mafrica · Cardona |
+| **2026** | Frontend Developer | Opsmonitor · remote (California) |
+| **2025&nbsp;–&nbsp;26** | Full Stack Intern | ESSI, UPC · Barcelona |
+| **2025** | Full Stack Intern | GooApps · Barcelona |
+| **2021&nbsp;–&nbsp;26** | BSc in Computer Engineering, Software Engineering major. Thesis graded 9.3/10 | FIB, UPC · Barcelona |
 
-<table width="100%">
-  <tr>
-    <td width="50%"><a href="https://www.gradetracker.es/"><img src="assets/card-grade-tracker.svg" width="100%" alt="Grade Tracker" /></a></td>
-    <td width="50%"><a href="https://fib-hub.vercel.app/"><img src="assets/card-fib-hub.svg" width="100%" alt="FIB Hub" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://mondj-website.vercel.app/"><img src="assets/card-mon-dj.svg" width="100%" alt="Mon DJ" /></a></td>
-    <td width="50%"><a href="https://busos-alco.vercel.app/"><img src="assets/card-bus-schedule.svg" width="100%" alt="Bus Schedule" /></a></td>
-  </tr>
-</table>
+## Stack
 
-<br/>
+**Every day** &nbsp; TypeScript · React · Next.js · Angular · Node.js
 
-## ▌ FIELD RECORD
+**In production** &nbsp; Vue 3 · FastAPI · ASP.NET Core · C# · SQL Server · PostgreSQL · Docker · WebSockets
 
-```
-2026 ▐█ MAFRICA ········· Software Engineer ····· internal business software
-2026 ▐█ OPSMONITOR ······ Frontend Developer ····· logistics web app · California · remote
-2025 ▐█ ESSI-UPC ········ Full-Stack Intern ······ Docker-based Taiga deployment
-2025 ▐█ GOOAPPS ········· Full-Stack Intern ······ React mobile apps + Angular CRM
-2021 ▐█ FIB-UPC ········· Software Engineering ··· thesis graded 9.3/10
-```
+**Also** &nbsp; Python · Java · Astro · three.js · SwiftUI · Tailwind CSS
 
-<br/>
+## How I work
 
-## ▌ WEAPONS
+A short spec before any code, so we both know when it is finished. Small phases, each one testable on its own. Everything runs on my machine before it reaches production. Between two solutions that work, I pick the one that is easier to set up and hand over.
 
-<div align="center">
+## ALCO
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind,nodejs,postgres,docker,java,python,git&theme=dark&perline=12" alt="Tech stack" />
+Open-format DJ for weddings, town festivals, clubs and company events. Booking and sets at [polalco.com/alco](https://www.polalco.com/alco) and on [Instagram](https://www.instagram.com/pol.alco/).
 
-</div>
+<br>
 
-<br/>
-
-<div align="center">
-
-<img src="assets/footer.svg" width="100%" alt="Let's build something dangerous. polalcoverros@gmail.com" />
-
-<br/>
-
-[![EMAIL](https://img.shields.io/badge/EMAIL-polalcoverros%40gmail.com-ff0033?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:polalcoverros@gmail.com)
-[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-polalco.com-ffffff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000)](https://www.polalco.com)
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-ff0033?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/pol-alcoverro-sabat%C3%A9-6519192a1/)
-[![CV](https://img.shields.io/badge/CV-DOWNLOAD-ffffff?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=000000)](https://www.polalco.com/Pol-Alcoverro-CV.pdf)
-
-</div>
+<p align="center">
+  <sub>Barcelona &nbsp;·&nbsp; <a href="https://www.polalco.com">polalco.com</a></sub>
+</p>
