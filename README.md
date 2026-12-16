@@ -24,7 +24,7 @@ On my own time I ship small products that people actually use, and I play as a D
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
 | **[GradeTracker](https://www.gradetracker.es/)** | University grade calculator and progress tracker, with what-if calculations and an AI chatbot for academic planning. | Next.js · TypeScript |
-| **[FIB Hub](https://fib-hub.vercel.app/)** | Searchable hub of notes, past exams, solutions and professor reviews for FIB students. [Source](https://github.com/polalco13/fib-hub) | React · Node.js · PostgreSQL |
+| **[FIB Hub](https://fib-hub.vercel.app/)** | Notes, past exams and solutions for FIB students, plus a timetable builder and optimiser fed by the faculty's official API. [Source](https://github.com/polalco13/fib-hub) | Next.js · tRPC · Prisma · PostgreSQL |
 | **[BusosPenedès](https://busos-alco.vercel.app/)** | Bus timetables between the Alt Penedès and Barcelona, made to be checked on a phone while you wait at the stop. [Source](https://github.com/polalco13/transport-penedes) | Next.js · TypeScript |
 | **[Escaque](https://escaque.pol-alcoverro.workers.dev)** | Personal chess trainer that always shows your estimated Elo: rated puzzles, games against Stockfish with move-by-move analysis, an opening library with spaced repetition, and friends' Lichess and Chess.com ratings side by side. [Source](https://github.com/polalco13/escaque) | React · TypeScript · Stockfish (WASM) · Cloudflare Workers + D1 |
 | **[polalco.com](https://www.polalco.com)** | My own site: one page, two channels. Engineer by day, DJ by night. [Source](https://github.com/polalco13/newportfolio) | Astro · TypeScript · WebGL |
