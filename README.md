@@ -12,7 +12,7 @@ I'm a software engineer at [The Etailers](https://www.theetailers.com) in Barcel
 On my own time I ship small products that people actually use, and I play as a DJ under the name **ALCO**.
 
 <p>
-  <a href="https://www.polalco.com/dev">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.polalco.com/work">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/pol-alcoverro-sabat%C3%A9-6519192a1/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:polalcoverros@gmail.com">polalcoverros@gmail.com</a>
 </p>
@@ -26,6 +26,7 @@ On my own time I ship small products that people actually use, and I play as a D
 | **[GradeTracker](https://www.gradetracker.es/)** | University grade calculator and progress tracker, with what-if calculations and an AI chatbot for academic planning. | Next.js · TypeScript |
 | **[FIB Hub](https://fib-hub.vercel.app/)** | Searchable hub of notes, past exams, solutions and professor reviews for FIB students. [Source](https://github.com/polalco13/fib-hub) | React · Node.js · PostgreSQL |
 | **[BusosPenedès](https://busos-alco.vercel.app/)** | Bus timetables between the Alt Penedès and Barcelona, made to be checked on a phone while you wait at the stop. [Source](https://github.com/polalco13/transport-penedes) | Next.js · TypeScript |
+| **[Escaque](https://escaque.pol-alcoverro.workers.dev)** | Personal chess trainer that always shows your estimated Elo: rated puzzles, games against Stockfish with move-by-move analysis, an opening library with spaced repetition, and friends' Lichess and Chess.com ratings side by side. [Source](https://github.com/polalco13/escaque) | React · TypeScript · Stockfish (WASM) · Cloudflare Workers + D1 |
 | **[polalco.com](https://www.polalco.com)** | My own site: one page, two channels. Engineer by day, DJ by night. [Source](https://github.com/polalco13/newportfolio) | Astro · TypeScript · WebGL |
 
 ## Experience
@@ -53,7 +54,7 @@ A short spec before any code, so we both know when it is finished. Small phases,
 
 ## ALCO
 
-Open-format DJ for weddings, town festivals, clubs and company events. Booking and sets at [polalco.com/alco](https://www.polalco.com/alco) and on [Instagram](https://www.instagram.com/pol.alco/).
+Open-format DJ for weddings, town festivals, clubs and company events. Booking at [polalco.com](https://www.polalco.com) and on [Instagram](https://www.instagram.com/pol.alco/).
 
 <br>
 
