@@ -9,7 +9,7 @@
 
 I'm a software engineer at [The Etailers](https://www.theetailers.com) in Barcelona. I build the data pipelines behind EcommGuard, our ecommerce analytics dashboards, and I automate the recurring data and operations work that nobody should be doing by hand.
 
-On my own time I ship small products that people actually use, and I play as a DJ under the name **ALCO**.
+On my own time I design, build and ship small products of my own, and I play as a DJ under the name **ALCO**.
 
 <p>
   <a href="https://www.polalco.com/work">Portfolio</a> &nbsp;·&nbsp;
@@ -33,8 +33,8 @@ On my own time I ship small products that people actually use, and I play as a D
 | When | Role | Where |
 | :-- | :-- | :-- |
 | **2026&nbsp;–&nbsp;now** | Software Engineer | The Etailers · Barcelona |
-| **2026** | Full Stack Developer | Mafrica · Cardona |
-| **2026** | Frontend Developer | Opsmonitor · remote (California) |
+| **2026** | Full Stack Developer | Mafrica · Manresa |
+| **2026** | Full Stack Developer | Opsmonitor · remote (California) |
 | **2025&nbsp;–&nbsp;26** | Full Stack Intern | ESSI, UPC · Barcelona |
 | **2025** | Full Stack Intern | GooApps · Barcelona |
 | **2021&nbsp;–&nbsp;26** | BSc in Computer Engineering, Software Engineering major. Thesis graded 9.3/10 | FIB, UPC · Barcelona |
