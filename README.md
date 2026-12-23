@@ -7,9 +7,7 @@
   </a>
 </p>
 
-I'm a software engineer at [The Etailers](https://www.theetailers.com) in Barcelona. I build the data pipelines behind EcommGuard, our ecommerce analytics dashboards, and I automate the recurring data and operations work that nobody should be doing by hand.
-
-On my own time I design, build and ship small products of my own, and I play as a DJ under the name **ALCO**.
+I build web products end to end: the data, the APIs, who gets to see what, the interface and the deployment. I'm a software engineer at [The Etailers](https://www.theetailers.com) in Barcelona, and on my own time I design and ship small products of my own.
 
 <p>
   <a href="https://www.polalco.com/work">Portfolio</a> &nbsp;·&nbsp;
@@ -19,44 +17,59 @@ On my own time I design, build and ship small products of my own, and I play as 
 
 <br>
 
-## Selected work
+<a href="https://www.polalco.com/work#ecommguard"><img src="assets/ecommguard.webp" width="100%" alt="EcommGuard. Illustration: five different signals flow into one report, where each becomes a colour in the same bar chart."></a>
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| **[GradeTracker](https://www.gradetracker.es/)** | University grade calculator and progress tracker, with what-if calculations and an AI chatbot for academic planning. | Next.js · TypeScript |
-| **[BusosPenedès](https://busos-alco.vercel.app/)** | Bus timetables between the Alt Penedès and Barcelona, made to be checked on a phone while you wait at the stop. [Source](https://github.com/polalco13/transport-penedes) | Next.js · TypeScript |
-| **[Escaque](https://escaque.pol-alcoverro.workers.dev)** | Personal chess trainer that always shows your estimated Elo: rated puzzles, games against Stockfish with move-by-move analysis, an opening library with spaced repetition, and friends' Lichess and Chess.com ratings side by side. [Source](https://github.com/polalco13/escaque) | React · TypeScript · Stockfish (WASM) · Cloudflare Workers + D1 |
-| **[polalco.com](https://www.polalco.com)** | My own site: one page, two channels. Engineer by day, DJ by night. [Source](https://github.com/polalco13/newportfolio) | Astro · TypeScript · WebGL |
+**One dashboard per client company, fed by every tool it uses.** I build and run this platform at The Etailers, from the importers to the interface. Data updates run on a schedule and publish only if their tests pass, and each dashboard sits behind roles, row-level security and two-step verification.
+
+7 client dashboards in production, almost 2,000 automated tests. It is company code, so the repo is private: [see how it works](https://www.polalco.com/work#ecommguard).
+
+<sub>React · TypeScript · Supabase · Cloudflare Workers · GitHub Actions</sub>
+
+<br>
+
+<a href="https://www.gradetracker.es/"><img src="assets/gradetracker.webp" width="100%" alt="GradeTracker. A Calculus II card in Catalan: midterm 8.0, coursework 9.0, final exam pending. Current grade 4.20, and a 1.6 in the final is enough to pass."></a>
+
+**Tells university students what mark they still need to pass.** Every task has a weight and a score, and the app works out the grade so far and the average you need on what is left. An AI assistant answers from the same numbers. I built it, and Joan Solé did the current redesign.
+
+Live at [gradetracker.es](https://www.gradetracker.es/), in Catalan.
+
+<sub>Next.js · TypeScript · Supabase · OpenAI</sub>
+
+<br>
+
+<a href="https://escaque.pol-alcoverro.workers.dev"><img src="assets/escaque.webp" width="100%" alt="Escaque. A chessboard from the app showing the Italian Game, with green arrows for good replies and an orange one for a doubtful reply."></a>
+
+**A personal chess trainer that always tells you your level.** Rated puzzles, games against Stockfish running in your browser, a review of every mistake, and an opening library whose lines are checked against the engine in a test. Progress syncs between devices without an account.
+
+[Try it](https://escaque.pol-alcoverro.workers.dev) (in Spanish) or [read the source](https://github.com/polalco13/escaque).
+
+<sub>React · TypeScript · Stockfish (WASM) · Cloudflare Workers + D1</sub>
+
+<br>
+
+## More public code
+
+- **[BusosPenedès](https://github.com/polalco13/transport-penedes)**: the next buses between the Alt Penedès and Barcelona, made to be checked on a phone at the stop. [Open it](https://busos-alco.vercel.app/)
+- **Taiga for software engineering courses**: my thesis at FIB, graded 9.3/10. It adds Google sign-in and a project metrics dashboard to Taiga. [Frontend](https://github.com/Taiga-ESSI/taiga-front) and [backend](https://github.com/Taiga-ESSI/taiga-back)
+- **[polalco.com](https://github.com/polalco13/newportfolio)**: my own site, built with Astro and WebGL. [Open it](https://www.polalco.com)
 
 ## Experience
 
-| When | Role | Where |
-| :-- | :-- | :-- |
-| **2026&nbsp;–&nbsp;now** | Software Engineer | The Etailers · Barcelona |
-| **2026** | Full Stack Developer | Mafrica · Manresa |
-| **2026** | Full Stack Developer | Opsmonitor · remote (California) |
-| **2025&nbsp;–&nbsp;26** | Full Stack Intern | ESSI, UPC · Barcelona |
-| **2025** | Full Stack Intern | GooApps · Barcelona |
-| **2021&nbsp;–&nbsp;26** | BSc in Computer Engineering, Software Engineering major. Thesis graded 9.3/10 | FIB, UPC · Barcelona |
+- **The Etailers**, Barcelona: Software Engineer, since 2026
+- **Mafrica**, Manresa: Full Stack Developer, 2026
+- **Opsmonitor**, California (remote): Full Stack Developer, 2026
+- **ESSI, UPC**, Barcelona: Full Stack Intern, 2025–26
+- **GooApps**, Barcelona: Full Stack Intern, 2025
+- **FIB, UPC**, Barcelona: BSc in Computer Engineering, Software Engineering major, 2021–26
 
 ## Stack
 
-**Every day** &nbsp; TypeScript · React · Next.js · Angular · Node.js
+**Every day** &nbsp; TypeScript · React · Next.js · Angular · Node.js · Supabase · Cloudflare Workers
 
 **In production** &nbsp; Vue 3 · FastAPI · ASP.NET Core · C# · SQL Server · PostgreSQL · Docker · WebSockets
 
 **Also** &nbsp; Python · Java · Astro · three.js · SwiftUI · Tailwind CSS
 
-## How I work
-
-A short spec before any code, so we both know when it is finished. Small phases, each one testable on its own. Everything runs on my machine before it reaches production. Between two solutions that work, I pick the one that is easier to set up and hand over.
-
-## ALCO
-
-Open-format DJ for weddings, town festivals, clubs and company events. Booking at [polalco.com](https://www.polalco.com) and on [Instagram](https://www.instagram.com/pol.alco/).
-
 <br>
 
-<p align="center">
-  <sub>Barcelona &nbsp;·&nbsp; <a href="https://www.polalco.com">polalco.com</a></sub>
-</p>
+Off the clock I'm **ALCO**, an open-format DJ: [polalco.com](https://www.polalco.com) and [Instagram](https://www.instagram.com/pol.alco/).
